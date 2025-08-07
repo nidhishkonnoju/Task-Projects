@@ -1,0 +1,123 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Color Palette */
+:root {
+  --barn-red: #780000ff;
+  --fire-brick: #c1121fff;
+  --papaya-whip: #fdf0d5ff;
+  --prussian-blue: #003049ff;
+  --air-superiority-blue: #669bbcff;
+}
+
+/* Body styling */
+body {
+  background: linear-gradient(135deg, var(--prussian-blue), var(--air-superiority-blue));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  background-color: var(--papaya-whip);
+  padding: 30px;
+  border-radius: 70px;
+  box-shadow: 0 10px 30px var(--prussian-blue);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Title */
+.todo-web h2 {
+  color: var(--prussian-blue);
+  display: flex;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.todo-web h2 img {
+  width: 28px;
+  margin-left: 15px;
+}
+
+/* Input and button */
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#input-box {
+  flex: 1;
+  padding: 15px 25px;
+  border: 1px solid var(--prussian-blue);
+  border-radius: 25px;
+  font-size: 20px;
+  background: transparent;
+  color: var(--prussian-blue);
+}
+
+button {
+  background-color: var(--fire-brick);
+  padding: 12px 20px;
+  color: var(--papaya-whip);
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: var(--barn-red);
+}
+
+/* List styles */
+ul#list-container {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul#list-container li {
+  position: relative;
+  padding: 12px 15px;
+  background: var(--air-superiority-blue);
+  font-size: 18px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: var(--papaya-whip);
+}
+
+/* Checked (done) tasks */
+ul#list-container li.checked {
+  text-decoration: line-through;
+  color: var(--prussian-blue);
+  background: var(--papaya-whip);
+}
+
+/* Close button (×) */
+ul#list-container li span {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: var(--papaya-whip);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+ul#list-container li span:hover {
+  color: var(--barn-red);
+}
